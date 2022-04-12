@@ -44,7 +44,7 @@ KMF는 존재하는 개체와 데이터, 그들간의 관계를 지식 수준으
 
 ### 동아대 학과 강의
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aa77efcd-da17-4606-be5c-c3747b9ade4e/Untitled.png)
+![수강신청 조회](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aa77efcd-da17-4606-be5c-c3747b9ade4e/Untitled.png)
 
 [관계]
 
@@ -88,7 +88,7 @@ KMF는 존재하는 개체와 데이터, 그들간의 관계를 지식 수준으
 
 [OpenAPI활용가이드_부산버스정보시스템_v2.0 (2).docx](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/129fdea4-eda8-4065-8155-9cede97f3b8b/OpenAPI활용가이드_부산버스정보시스템_v2.0_(2).docx)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3613a494-46ce-43b3-82f5-fd47586ce0bc/Untitled.png)
+![사하 10 버스 데이터](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3613a494-46ce-43b3-82f5-fd47586ce0bc/Untitled.png)
 
 [관계]
 
