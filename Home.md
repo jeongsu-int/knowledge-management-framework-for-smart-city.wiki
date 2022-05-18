@@ -70,9 +70,9 @@ KMF는 존재하는 개체와 데이터, 그들간의 관계를 지식 수준으
 
 ---
 
-### 동아대 학과 강의
+### 스마트 캠퍼스 강의 모델
 
-![수강신청 조회](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aa77efcd-da17-4606-be5c-c3747b9ade4e/Untitled.png)
+<p align="center"><img src="https://github.com/Auint/knowledge-management-framework-for-smart-city/blob/main/diagrams/Lecture_model.png?raw=true" width=700 height=500></p>
 
 [관계]
 
@@ -112,11 +112,11 @@ KMF는 존재하는 개체와 데이터, 그들간의 관계를 지식 수준으
 
 ---
 
-### 부산 버스 API - 사하 10 ([url](http://apis.data.go.kr/6260000/BusanBIMS/busInfoByRouteId?lineid=5291010000&serviceKey=3BkJ5XH7nvj1BsbJOiTm5bpntxuDiaEejcTvIxpqvDuF%2BibUVumXCClzCyL15F%2BmZT8cBc5Tryw6slexyzYrVQ%3D%3D))
+### 스마트 캠퍼스 버스 모델 - 사하 10 ([url](http://apis.data.go.kr/6260000/BusanBIMS/busInfoByRouteId?lineid=5291010000&serviceKey=3BkJ5XH7nvj1BsbJOiTm5bpntxuDiaEejcTvIxpqvDuF%2BibUVumXCClzCyL15F%2BmZT8cBc5Tryw6slexyzYrVQ%3D%3D))
 
 [OpenAPI활용가이드_부산버스정보시스템_v2.0 (2).docx](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/129fdea4-eda8-4065-8155-9cede97f3b8b/OpenAPI활용가이드_부산버스정보시스템_v2.0_(2).docx)
 
-![사하 10 버스 데이터](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3613a494-46ce-43b3-82f5-fd47586ce0bc/Untitled.png)
+<p align="center"><img src="https://github.com/Auint/knowledge-management-framework-for-smart-city/blob/main/diagrams/Bus_model.png?raw=true" width=700></p>
 
 [관계]
 
@@ -141,3 +141,35 @@ KMF는 존재하는 개체와 데이터, 그들간의 관계를 지식 수준으
 도착 버스 시간 정보, nodeID
 
 [+] 벡터를 이용해 버스 인원 체크
+
+---
+
+### 스마트 캠퍼스 대학식당 모델
+
+<p align="center"><img src="https://github.com/Auint/knowledge-management-framework-for-smart-city/blob/main/diagrams/Uni_Cafeteria_model.png?raw=true" width=700></p>
+
+[관계]
+
+사용자 - eat → Day_Menu
+
+사용자 ← provide info - Day_Menu
+
+[Node(Labels)]
+
+Day_Menu
+
+[속성]
+
+가격, 메뉴 재고 유무, 구분(ex_조식, 중식, 석식 / 정식, 일품 양분식 등), 날짜, 대학 식당 이름
+
+[Node(Labels)]
+
+사용자
+
+[속성]
+
+사용자 데이터(ex_교수 정보, 학생 정보), 당일 대학 식당 이용 데이터
+
+[+] 대학교 캠퍼스 식당 키오스크와 네트워크 통신
+
+[+] 조회(메뉴 재고 유무, 당일 메뉴 정보), 결제 등에 이용
