@@ -112,7 +112,7 @@ KMF는 존재하는 개체와 데이터, 그들간의 관계를 지식 수준으
 
 ---
 
-### 스마트 캠퍼스 버스 모델 - 사하 10 ([url](http://apis.data.go.kr/6260000/BusanBIMS/busInfoByRouteId?lineid=5291010000&serviceKey=3BkJ5XH7nvj1BsbJOiTm5bpntxuDiaEejcTvIxpqvDuF%2BibUVumXCClzCyL15F%2BmZT8cBc5Tryw6slexyzYrVQ%3D%3D))
+### 스마트 캠퍼스 버스 모델 - ([사하 10](http://apis.data.go.kr/6260000/BusanBIMS/busInfoByRouteId?lineid=5291010000&serviceKey=3BkJ5XH7nvj1BsbJOiTm5bpntxuDiaEejcTvIxpqvDuF%2BibUVumXCClzCyL15F%2BmZT8cBc5Tryw6slexyzYrVQ%3D%3D))
 
 [OpenAPI활용가이드_부산버스정보시스템_v2.0 (2).docx](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/129fdea4-eda8-4065-8155-9cede97f3b8b/OpenAPI활용가이드_부산버스정보시스템_v2.0_(2).docx)
 
