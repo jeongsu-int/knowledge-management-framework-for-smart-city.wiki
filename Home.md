@@ -173,3 +173,39 @@ Day_Menu
 [+] 대학교 캠퍼스 식당 키오스크와 네트워크 통신
 
 [+] 조회(메뉴 재고 유무, 당일 메뉴 정보), 결제 등에 이용
+
+---
+
+### 스마트 캠퍼스 학과 사이트 모델
+
+<p align="center"><img src="https://github.com/Auint/knowledge-management-framework-for-smart-city/blob/Joyagdol_branch/diagrams/Department_Site_model.png?raw=true"></p>
+
+[관계]
+
+교직원 - Manage → 학과 사이트
+
+학생 ← Provide Info - 학과 사이트
+
+[Node(Label)]
+
+학과 사이트
+
+[속성]
+
+학과 사이트 url, 학과 공지(장학, 행사) 등
+
+[Node(Label)]
+
+교직원
+
+[속성]
+
+대학, 학부(과), 교직원_ID 등
+
+[Node(Label)]
+
+학생
+
+[속성]
+
+학번, 대학, 학부(과), 학적상태, 학년, 생년월일, 수업구분, 주소, 휴대폰, 메일, nodeID, Student_ID, Student_PW
